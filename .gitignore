@@ -1,0 +1,10 @@
+Binaries/
+/Build/Windows/FileOpenOrder/
+Builds/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.suo
+*.blend1
